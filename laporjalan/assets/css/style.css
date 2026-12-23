@@ -1,0 +1,238 @@
+:root {
+  --lj-ink: #111827;
+  --lj-slate: #1e293b;
+  --lj-muted: #64748b;
+  --lj-bg: #f6f7f9;
+  --lj-surface: #ffffff;
+  --lj-border: #e2e8f0;
+  --lj-border-strong: #cbd5e1;
+  --lj-accent: #111827;
+  --lj-accent-hover: #273244;
+  --lj-warm: #b45309;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: var(--lj-bg);
+  color: var(--lj-ink);
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6, .brand-font {
+  font-family: 'Poppins', 'Inter', sans-serif;
+  letter-spacing: -0.015em;
+}
+
+.lj-navbar {
+  background-color: var(--lj-ink);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 0.85rem 0;
+}
+
+.lj-brand-badge {
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  background-color: var(--lj-surface);
+  color: var(--lj-ink);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.95rem;
+}
+
+.lj-card {
+  background: var(--lj-surface);
+  border: 1px solid var(--lj-border);
+  border-radius: 12px;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+}
+
+.btn-navy,
+.btn-sky {
+  background-color: var(--lj-ink);
+  color: #ffffff;
+  border: 1px solid var(--lj-ink);
+  border-radius: 8px;
+  font-weight: 500;
+  padding: 0.58rem 1.15rem;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.btn-navy:hover,
+.btn-sky:hover,
+.btn-navy:focus,
+.btn-sky:focus {
+  background-color: var(--lj-accent-hover);
+  border-color: var(--lj-accent-hover);
+  color: #ffffff;
+}
+
+.form-control,
+.form-select {
+  border-color: var(--lj-border-strong);
+  border-radius: 8px;
+  font-size: 0.92rem;
+  color: var(--lj-ink);
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--lj-ink);
+  box-shadow: 0 0 0 3px rgba(17, 24, 39, 0.08);
+}
+
+.input-group-text {
+  background-color: #f8fafc;
+  border-color: var(--lj-border-strong);
+  color: var(--lj-muted);
+  border-radius: 8px 0 0 8px;
+}
+
+.input-group .form-control {
+  border-radius: 0 8px 8px 0;
+}
+
+.lj-auth-panel {
+  background-color: var(--lj-slate);
+  color: #f8fafc;
+  border-right: 1px solid var(--lj-border);
+}
+
+.lj-auth-tag {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: #cbd5e1;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 6px;
+  padding: 0.25rem 0.6rem;
+}
+
+.badge-status {
+  display: inline-block;
+  padding: 0.28rem 0.65rem;
+  border-radius: 6px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  border: 1px solid transparent;
+}
+
+.status-menunggu {
+  background-color: #fffbeb;
+  color: #92400e;
+  border-color: #fde68a;
+}
+
+.status-diverifikasi {
+  background-color: #f0f9ff;
+  color: #075985;
+  border-color: #bae6fd;
+}
+
+.status-diproses {
+  background-color: #f5f3ff;
+  color: #5b21b6;
+  border-color: #ddd6fe;
+}
+
+.status-selesai {
+  background-color: #f0fdf4;
+  color: #166534;
+  border-color: #bbf7d0;
+}
+
+.status-ditolak {
+  background-color: #fef2f2;
+  color: #991b1b;
+  border-color: #fecaca;
+}
+
+.lj-map-box {
+  width: 100%;
+  height: 460px;
+  border-radius: 10px;
+  border: 1px solid var(--lj-border);
+  z-index: 1;
+}
+
+.admin-sidebar {
+  width: 250px;
+  min-height: 100vh;
+  background-color: var(--lj-ink);
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+}
+
+.admin-main {
+  flex-grow: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.admin-topbar {
+  background-color: var(--lj-surface);
+  border-bottom: 1px solid var(--lj-border);
+  padding: 0.85rem 1.25rem;
+}
+
+.sidebar-link {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  padding: 0.62rem 1.25rem;
+  color: #cbd5e1;
+  text-decoration: none;
+  font-size: 0.9rem;
+  border-left: 3px solid transparent;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.sidebar-link:hover,
+.sidebar-link.active {
+  background-color: rgba(255, 255, 255, 0.06);
+  color: #ffffff;
+  border-left-color: #f59e0b;
+}
+
+@media (max-width: 991.98px) {
+  .admin-sidebar {
+    position: fixed;
+    top: 0;
+    left: -260px;
+    z-index: 1050;
+    transition: left 0.2s ease;
+  }
+  .admin-sidebar.show {
+    left: 0;
+  }
+  .sidebar-backdrop {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(15, 23, 42, 0.45);
+    z-index: 1040;
+  }
+  .sidebar-backdrop.show {
+    display: block;
+  }
+}
+
+@media (max-width: 767.98px) {
+  body.has-mobile-nav {
+    padding-bottom: 72px;
+  }
+  .lj-map-box {
+    height: 340px;
+  }
+}
